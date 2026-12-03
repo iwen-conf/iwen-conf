@@ -1,181 +1,50 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=iwen&fontSize=80&fontColor=58a6ff&fontAlignY=35&desc=Systems%20Builder%20%7C%20Tool%20Architect%20%7C%20AI%20Engineer&descSize=18&descColor=8b949e&descAlignY=55&animation=fadeIn" alt="iwen profile header" />
+  <img src="./assets/header-card.svg" alt="iwen (@iwen-conf) — Systems Engineer, Founder of Banyan Studio, Photographer" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=%E7%B2%BE%E7%AE%80%E9%AB%98%E6%95%88%EF%BC%8C%E6%AF%AB%E6%97%A0%E5%86%97%E4%BD%99%E3%80%82;Build+tools%2C+not+just+apps.;%E4%BD%BF%E7%94%A8+Docker+Agent+%E6%9E%84%E5%BB%BA%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E4%BD%9C%E6%B5%81" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/iwen-conf">
-    <img src="https://img.shields.io/badge/GitHub-iwen--conf-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-  </a>
-  <a href="https://github.com/iwen-conf?tab=repositories">
-    <img src="https://img.shields.io/badge/Focus-Open%20Source%20Projects-1f6feb?style=for-the-badge&logo=git&logoColor=white" alt="Open source projects" />
-  </a>
-  <a href="https://github.com/iwen-conf?tab=followers">
-    <img src="https://img.shields.io/github/followers/iwen-conf?style=for-the-badge&logo=github&label=Followers&color=1f6feb" alt="GitHub followers" />
-  </a>
-  <a href="https://github.com/iwen-conf">
-    <img src="https://komarev.com/ghpvc/?username=iwen-conf&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile views" />
-  </a>
+  <a href="https://blog.iluwen.cn/"><img src="https://img.shields.io/badge/个人主站-blog.iluwen.cn-1d1d1f?style=flat-square" alt="Personal Site" /></a>
+  <a href="https://blog.iluwen.cn/about"><img src="https://img.shields.io/badge/关于我-About_%26_Now-374151?style=flat-square" alt="About" /></a>
+  <a href="https://album.iluwen.cn/"><img src="https://img.shields.io/badge/摄影画册-album.iluwen.cn-0f172a?style=flat-square" alt="Photography" /></a>
+  <a href="https://www.iluwen.cn/"><img src="https://img.shields.io/badge/小榕树工作室-www.iluwen.cn-1f6f54?style=flat-square" alt="Banyan Studio" /></a>
+  <a href="https://authgebra.iluwen.cn/#sandbox"><img src="https://img.shields.io/badge/⚡_Rust_WASM_沙箱-Authgebra-059669?style=flat-square" alt="Authgebra WASM Sandbox" /></a>
+  <a href="https://docs.iluwen.cn/"><img src="https://img.shields.io/badge/文档中心-docs.iluwen.cn-1877f2?style=flat-square" alt="Docs" /></a>
 </p>
 
 ---
 
-## 🧬 whoami
+### 关于我 · About
 
-```go
-package main
+你好，我是 **iwen**——底层系统工程师、[**小榕树信息技术服务工作室（Banyan Studio）**](https://www.iluwen.cn/) 主理人，也是一名长期记录高原与城市日常的摄影创作者。
 
-type Engineer struct {
-    Name     string
-    Location string
-    Focus    []string
-    Building []string
-    Motto    string
-}
-
-var iwen = Engineer{
-    Name:     "iwen",
-    Location: "Shanghai, China",
-    Focus:    []string{"Systems Programming", "AI Toolchain", "Infrastructure"},
-    Building: []string{
-        "dipt       - Pull container images without installing Docker",
-        "apifox-mcp - Manage Apifox projects with AI assistants",
-        "HyperCode  - Code orchestration and review loops for agent workflows",
-        "BanyanHub  - Enterprise release management platform",
-    },
-    Motto: "精简高效，毫无冗余。",
-}
-
-func main() {
-    iwen.BuildUsefulThings()
-}
-```
-
-I build developer tools, systems software, and AI-assisted workflows, with most recent work centered on Go, Rust, automation, and platform integration.
+- **向下扎根**：专注 Rust（`forbid(unsafe_code)`）与 Go 1.26 显式分层系统（零 `reflect`、零裸类型断言），把复杂计算与确定性收敛在底层内核。
+- **私有化与零运维**：公开阵地 100% 跑在 Cloudflare 边缘，商业软件以单二进制 / Docker Compose / 懒猫微服 LPK + 离线 Ed25519 许可证交付。
+- **向上留白**：写代码和按快门遵循同一套纪律——删去多余噪音，留出清晰的秩序与呼吸感。
 
 ---
 
-## ⚡ Tech Arsenal
+### 核心系统与开源作品 · Selected Craft
 
-### 🔧 Systems & Backend
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-### 🎨 Frontend
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![SolidJS](https://img.shields.io/badge/SolidJS-2C4F7C?style=flat-square&logo=solid&logoColor=white)
-
-### 🏗 Infra & Cloud
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-### 🤖 AI & Tools
-![Claude](https://img.shields.io/badge/Claude-191919?style=flat-square&logo=anthropic&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-FF6B35?style=flat-square&logoColor=white)
-![Dagger](https://img.shields.io/badge/Dagger-131226?style=flat-square&logo=dagger&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+| 项目 | 定位 | 核心亮点 | 入口 |
+| :--- | :--- | :--- | :--- |
+| **Authgebra `v0.2.0`** | 可验证关系代数授权基础设施（核心 IP） | Rust 1.98 `forbid(unsafe_code)`，统一 RBAC / ABAC / ReBAC；**14.2 ns** 零分配点查、**0.23 ms** 十万级列表过滤、Explain 因果树；21 MB 单二进制与离线 Ed25519 商业许可证 | [官网与 WASM 沙箱](https://authgebra.iluwen.cn/#sandbox) · [文档](https://docs.iluwen.cn/authgebra/quickstart) · [下载站](https://releases.iluwen.cn/) · [五语言 SDK](https://github.com/iwen-conf/authgebra-sdks) |
+| **[utils-pkg](https://github.com/iwen-conf/utils-pkg)** | Go 1.24+ 安全基础库（MIT 开源 · `v0.7.0`） | 构造期 Fail-Fast 与标准 `%w` 错误链：`jwt`（`kid` 轮换与双级吊销）、`crypto`（AAD 绑定 AES-GCM + Argon2id）、`signedurl` v2、`pagination` 防篡改游标 | [源码](https://github.com/iwen-conf/utils-pkg) · [在线手册](https://docs.iluwen.cn/utils-pkg/overview) |
+| **[apifox-mcp](https://github.com/iwen-conf/apifox-mcp)** | MCP 协议接口协同服务器（★32） | 连接 Apifox 接口契约与 AI 编程助手，支持自然语言创建、更新与审计 API | [源码](https://github.com/iwen-conf/apifox-mcp) |
+| **[dipt](https://github.com/iwen-conf/dipt)** | 免 Docker Daemon 容器镜像拉取工具（★28） | 纯 Go 编写，无需本机安装 Docker 即可按指定 OS/Arch 拉取 OCI 镜像并打包 `.tar` 供离线部署 | [源码](https://github.com/iwen-conf/dipt) |
+| **VOMS** | 志愿者组织治理全栈平台（Authgebra 标杆样板） | Go 1.26 / Hertz 五层显式架构，全量接入 Authgebra Go SDK `v0.2.0`（102 Ops）、Outbox 对账与 ADR-30 联邦登录 | [实战复盘文档](https://docs.iluwen.cn/voms/case-study) |
 
 ---
 
-## 🔥 Featured Projects
+### 近期写作 · Selected Writing
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/iwen-conf/dipt">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=iwen-conf&repo=dipt&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=8b949e" alt="dipt repository card" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/iwen-conf/apifox-mcp">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=iwen-conf&repo=apifox-mcp&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=8b949e" alt="apifox-mcp repository card" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/iwen-conf/DormDB">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=iwen-conf&repo=DormDB&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=8b949e" alt="DormDB repository card" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/iwen-conf/ai-commit">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=iwen-conf&repo=ai-commit&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=8b949e" alt="ai-commit repository card" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-### 🚧 In Progress
-
-- `HyperCode`: agent-oriented code orchestration engine for execution, review, and validation loops.
-- `BanyanHub`: enterprise release management platform focused on delivery flow and control.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=iwen-conf&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=8b949e&ring_color=1f6feb" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iwen-conf&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e&langs_count=8" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=iwen-conf&theme=github-dark-blue&hide_border=true&background=0D1117&ring=1F6FEB&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" alt="GitHub streak stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=iwen-conf&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&area_color=1f6feb" alt="GitHub activity graph" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/iwen-conf/iwen-conf/output/github-snake-dark.svg" alt="Contribution snake" />
-</p>
-
----
-
-## 🏆 Achievements
-
-<p align="center">
-  <a href="https://github.com/iwen-conf?achievement=quickdraw&tab=achievements">
-    <img height="120" src="https://github.githubassets.com/assets/quickdraw-default--light-8f798b35341a.png" alt="Quickdraw achievement" />
-  </a>
-  <a href="https://github.com/iwen-conf?achievement=pull-shark&tab=achievements">
-    <img height="120" src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark achievement" />
-  </a>
-  <a href="https://github.com/iwen-conf?achievement=yolo&tab=achievements">
-    <img height="120" src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" alt="YOLO achievement" />
-  </a>
-  <a href="https://github.com/iwen-conf?achievement=starstruck&tab=achievements">
-    <img height="120" src="https://github.githubassets.com/assets/starstruck-default--light-a594e2a027e0.png" alt="Starstruck achievement" />
-  </a>
-  <a href="https://github.com/iwen-conf?achievement=pair-extraordinaire&tab=achievements">
-    <img height="120" src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" alt="Pair Extraordinaire achievement" />
-  </a>
-</p>
+- [放弃规则遍历：我们如何用 Rust 关系代数把企业权限点查压到 14.2ns](https://blog.iluwen.cn/blog/why-we-built-authgebra-with-rust-relational-algebra)
+- [告别 Casbin 拼接泥潭：VOMS 志愿者平台接入 Authgebra 102 接口实战复盘](https://blog.iluwen.cn/blog/voms-casbin-to-authgebra-zero-trust-migration)
+- [确定性与留白：从 14.2ns 关系代数内核到高原取景器里的慢功夫](https://blog.iluwen.cn/blog/on-determinism-and-negative-space)
+- [构建系统的克制：为什么我更希望 Go 工程始终像一件小工具](https://blog.iluwen.cn/blog/go-systems-should-feel-small)
+- RSS 订阅：[https://blog.iluwen.cn/feed.xml](https://blog.iluwen.cn/feed.xml) · 摄影展厅：[https://album.iluwen.cn/](https://album.iluwen.cn/)
 
 ---
 
 <p align="center">
-  <em>精简高效，毫无冗余。</em>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=120&section=footer" alt="Profile footer" />
+  <em>精简高效，毫无冗余 · Good ideas take root. Verifiable systems endure.</em>
 </p>
